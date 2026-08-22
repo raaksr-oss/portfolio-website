@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Architecture Portfolio - Showcasing innovative architectural designs and projects">
+    <title>Architect Portfolio - Professional Design & Architecture</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">ARCHITECT</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Designing Spaces,<br>Creating Futures</h1>
+            <p class="hero-subtitle">Award-winning architect specializing in contemporary and sustainable design</p>
+            <button class="cta-button">Explore My Work</button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>With over 10+ years of experience in architectural design, I specialize in creating innovative spaces that blend functionality with aesthetic excellence. My work focuses on sustainable design principles and cutting-edge architectural solutions.</p>
+                    <div class="skills">
+                        <div class="skill-tag">Sustainable Design</div>
+                        <div class="skill-tag">Contemporary Architecture</div>
+                        <div class="skill-tag">Urban Planning</div>
+                        <div class="skill-tag">BIM & CAD</div>
+                        <div class="skill-tag">3D Visualization</div>
+                        <div class="skill-tag">Project Management</div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>30+</h3>
+                        <p>Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="institutional">Institutional</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="residential">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=500&fit=crop" alt="Modern Villa">
+                        <div class="portfolio-overlay">
+                            <h3>Modern Villa Design</h3>
+                            <p>Contemporary residential architecture</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="commercial">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=500&fit=crop" alt="Office Complex">
+                        <div class="portfolio-overlay">
+                            <h3>Corporate Office Complex</h3>
+                            <p>Sustainable commercial space</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="institutional">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919abe?w=500&h=500&fit=crop" alt="Library Building">
+                        <div class="portfolio-overlay">
+                            <h3>Public Library</h3>
+                            <p>Community institutional design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="residential">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1570129477492-45dc003388cf?w=500&h=500&fit=crop" alt="Luxury Apartment">
+                        <div class="portfolio-overlay">
+                            <h3>Luxury Apartment Tower</h3>
+                            <p>High-end residential complex</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="commercial">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1452175906935-2b026bb4b922?w=500&h=500&fit=crop" alt="Shopping Mall">
+                        <div class="portfolio-overlay">
+                            <h3>Shopping Center</h3>
+                            <p>Retail and entertainment space</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="institutional">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1540932239986-310128078ceb?w=500&h=500&fit=crop" alt="Medical Center">
+                        <div class="portfolio-overlay">
+                            <h3>Medical Center</h3>
+                            <p>Healthcare facility design</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3>Architectural Design</h3>
+                    <p>Comprehensive design services from concept to detailed drawings</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌱</div>
+                    <h3>Sustainable Design</h3>
+                    <p>Eco-friendly solutions with green building principles</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📐</div>
+                    <h3>3D Visualization</h3>
+                    <p>Photorealistic renderings and virtual walkthroughs</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Project Management</h3>
+                    <p>End-to-end project oversight and execution</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏛️</div>
+                    <h3>Urban Planning</h3>
+                    <p>Master planning and site development strategies</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💡</div>
+                    <h3>Interior Design</h3>
+                    <p>Space planning and interior architectural solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p>contact@architect.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Location</h4>
+                        <p>New York, USA</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Architect Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
